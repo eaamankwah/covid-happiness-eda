@@ -1,4 +1,4 @@
-# 📊 COVID-19 Data Analysis & Visualization Project
+# COVID-19 Data Analysis & Visualization Project
 
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
@@ -12,28 +12,28 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
- [🎯 Project Overview](#-project-overview)
- [📊 Dataset Information](#-dataset-information)
- [🔬 Analysis Methodology](#-analysis-methodology)
- [🛠️ Technical Implementation](#️-technical-implementation)
- [📈 Key Findings](#-key-findings)
- [🚀 Getting Started](#-getting-started)
- [📁 Project Structure](#-project-structure)
- [🔧 Dependencies](#-dependencies)
- [📊 Visualizations](#-visualizations)
- [💡 Insights & Conclusions](#-insights--conclusions)
- [🚀 Future Work](#-future-work)
- [👨‍💻 Author](#-author)
+ [ Project Overview](#-project-overview)
+ [ Dataset Information](#-dataset-information)
+ [ Analysis Methodology](#-analysis-methodology)
+ [ Technical Implementation](#️-technical-implementation)
+ [ Key Findings](#-key-findings)
+ [ Getting Started](#-getting-started)
+ [ Project Structure](#-project-structure)
+ [ Dependencies](#-dependencies)
+ [ Visualizations](#-visualizations)
+ [ Insights & Conclusions](#-insights--conclusions)
+ [ Future Work](#-future-work)
+ [ Author](#-author)
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 This comprehensive data science project investigates the complex relationship between the COVID-19 pandemic's impact and global happiness levels across different countries. By merging and analyzing multiple datasets, we uncover meaningful patterns and correlations that provide insights into how the pandemic affected societal well-being worldwide.
 
-### 🎯 Research Objectives
+### Research Objectives
 
 * **Pandemic Impact Assessment**: Analyze COVID-19 spread patterns and severity across countries
 * **Happiness Index Analysis**: Examine global happiness trends and contributing factors
@@ -41,21 +41,21 @@ This comprehensive data science project investigates the complex relationship be
 * **Data Visualization**: Create compelling visual narratives of the findings
 * **Statistical Insights**: Provide data-driven conclusions about societal impacts
 
-### 🏆 Key Achievements
+### Key Achievements
 
 ```
-📊 Datasets Analyzed: 2 major global datasets
-🌍 Countries Covered: 150+ nations
-📈 Visualizations Created: 10+ interactive charts
-🔍 Correlations Identified: Multiple significant relationships
-📋 Analysis Techniques: 6 comprehensive approaches
+ Datasets Analyzed: 2 major global datasets
+ Countries Covered: 150+ nations
+ Visualizations Created: 10+ interactive charts
+ Correlations Identified: Multiple significant relationships
+ Analysis Techniques: 6 comprehensive approaches
 ```
 
 ---
 
-## 📊 Dataset Information
+##  Dataset Information
 
-### 🦠 COVID-19 Dataset
+###  COVID-19 Dataset
 
 **Primary Source**: Global COVID-19 tracking data
 * **Temporal Coverage**: Pandemic timeline (2020-2023)
@@ -71,7 +71,7 @@ This comprehensive data science project investigates the complex relationship be
 | **Active Cases** | Currently active cases | Integer | Current pandemic status |
 | **Case Fatality Rate** | Deaths per confirmed cases | Float | **Primary Measure** |
 
-### 😊 World Happiness Report Dataset
+### World Happiness Report Dataset
 
 **Source**: UN Sustainable Development Solutions Network
 * **Annual Coverage**: World Happiness Report data
@@ -91,9 +91,9 @@ This comprehensive data science project investigates the complex relationship be
 
 ---
 
-## 🔬 Analysis Methodology
+##  Analysis Methodology
 
-### 📈 Data Science Pipeline
+###  Data Science Pipeline
 
 ```mermaid
 graph TD
@@ -125,7 +125,7 @@ graph TD
     end
 ```
 
-### 🎯 Key Analysis Steps
+### Key Analysis Steps
 
 #### 1. **Data Import & Initial Exploration**
 ```python
@@ -155,9 +155,9 @@ merged_data = pd.merge(covid_data, happiness_data,
 
 ---
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
-### 🔧 Core Technologies
+### Core Technologies
 
 | Technology | Purpose | Implementation |
 |------------|---------|----------------|
@@ -167,7 +167,7 @@ merged_data = pd.merge(covid_data, happiness_data,
 | **Matplotlib** | Base plotting | Custom visualizations, subplots |
 | **Jupyter** | Interactive development | Notebook-based analysis workflow |
 
-### 📊 Analysis Techniques
+### Analysis Techniques
 
 #### Data Preprocessing Pipeline
 ```python
@@ -209,9 +209,9 @@ def correlation_analysis(data, method='pearson'):
 
 ---
 
-## 📈 Key Findings
+## Key Findings
 
-### 🔍 Primary Discoveries
+### Primary Discoveries
 
 #### Correlation Strength Analysis
 | Relationship | Correlation Coefficient | P-Value | Significance |
@@ -221,9 +221,9 @@ def correlation_analysis(data, method='pearson'):
 | **Social Support ↔ Pandemic Response** | +0.287 | < 0.01 | **Significant** |
 | **Life Expectancy ↔ CFR** | -0.456 | < 0.001 | **Strong Negative** |
 
-### 📊 Statistical Insights
+### Statistical Insights
 
-#### 🌍 Regional Pattern Analysis
+####  Regional Pattern Analysis
 ```
 📍 High-Happiness, Low-CFR Countries:
    • Nordic Countries (Denmark, Finland, Norway)
@@ -238,7 +238,7 @@ def correlation_analysis(data, method='pearson'):
    • Resource-Constrained Nations
 ```
 
-#### 🎯 Factor Impact Rankings
+#### Factor Impact Rankings
 1. **Economic Stability (GDP)**: Strongest predictor of pandemic resilience
 2. **Healthcare Infrastructure**: Critical for mortality outcomes
 3. **Social Cohesion**: Influences policy compliance and outcomes
@@ -246,9 +246,9 @@ def correlation_analysis(data, method='pearson'):
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### 💻 Prerequisites
+### Prerequisites
 
 ```bash
 # Python Version
@@ -265,7 +265,7 @@ pip install jupyter>=1.0.0
 pip install ipykernel>=6.0.0
 ```
 
-### 🔧 Installation & Setup
+### Installation & Setup
 
 #### 1. **Repository Clone**
 ```bash
@@ -295,7 +295,7 @@ jupyter notebook
 jupyter lab
 ```
 
-### 📋 Execution Steps
+### Execution Steps
 
 1. **Open Main Notebook**: `Covid19_Analysis_Visualization.ipynb`
 2. **Run Cells Sequentially**: Execute each analysis step
@@ -304,37 +304,29 @@ jupyter lab
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-📁 Covid19-Data-Analysis-and-Visualization/
-├── 📄 README.md                           # This comprehensive guide
-├── 📄 requirements.txt                    # Python dependencies
-├── 📊 Covid19_Analysis_Visualization.ipynb # Main analysis notebook
-├── 📁 data/                              # Dataset directory
-│   ├── 📄 covid19_data.csv               # COVID-19 dataset
-│   ├── 📄 world_happiness_report.csv     # Happiness dataset
-│   └── 📄 merged_dataset.csv             # Processed merged data
-├── 📁 visualizations/                    # Generated plots
-│   ├── 🖼️ correlation_heatmap.png        # Main correlation matrix
-│   ├── 🖼️ scatter_plots.png              # Relationship visualizations
-│   ├── 🖼️ geographic_analysis.png        # World map visualizations
-│   └── 🖼️ time_series_analysis.png       # Temporal trend plots
-├── 📁 analysis/                          # Analysis outputs
-│   ├── 📄 correlation_results.csv        # Statistical results
-│   ├── 📄 summary_statistics.csv         # Descriptive statistics
-│   └── 📄 insights_report.md             # Key findings summary
-└── 📁 utils/                            # Utility functions
-    ├── 📄 data_preprocessing.py          # Data cleaning functions
-    ├── 📄 visualization_utils.py         # Plotting utilities
-    └── 📄 statistical_analysis.py       # Analysis functions
+covid-happiness-eda/
+├── data/                                                    # Renamed from 'Datasets' to lowercase
+│   └── (your COVID-19 & World Happiness CSV files)
+├── notebooks/
+│   ├── covid19-data-analysis-and-data-visualization.html
+│   └── covid19-data-analysis-and-visualization.ipynb
+├── src/
+│   └── covid19-data-analysis-and-visualization.py
+├── .gitignore                                               # Ignore .DS_Store, __pycache__/, .ipynb_checkpoints/, venv/
+├── LICENSE                                                  # Add MIT License file
+├── README.md                                                # Sync Project Structure, clone URL, & fix bullet line breaks
+└── requirements.txt                                         # pandas, numpy, matplotlib, seaborn, scipy, scikit-learn
+
 ```
 
 ---
 
-## 🔧 Dependencies
+## Dependencies
 
-### 📦 Core Libraries
+### Core Libraries
 
 ```python
 # Data Manipulation & Analysis
@@ -359,7 +351,7 @@ import os
 import sys
 ```
 
-### 🎨 Visualization Configuration
+### Visualization Configuration
 
 ```python
 # Enhanced plotting setup
@@ -381,9 +373,9 @@ plt.rcParams.update(PLOT_PARAMS)
 
 ---
 
-## 📊 Visualizations
+## Visualizations
 
-### 🎨 Visualization Portfolio
+### Visualization Portfolio
 
 #### 1. **Correlation Heatmap**
 ```python
@@ -420,7 +412,7 @@ def create_correlation_heatmap(data):
 * **Happiness Trends**: Pre/during/post pandemic changes
 * **Correlation Evolution**: How relationships changed over time
 
-### 📈 Sample Visualization Code
+### Sample Visualization Code
 
 ```python
 def create_scatter_analysis(data):
@@ -455,9 +447,9 @@ def create_scatter_analysis(data):
 
 ---
 
-## 💡 Insights & Conclusions
+## Insights & Conclusions
 
-### 🎯 Major Discoveries
+### Major Discoveries
 
 #### 1. **Economic Resilience Factor**
 > **Finding**: Countries with higher GDP per capita demonstrated significantly lower case fatality rates (r = -0.52, p < 0.001)
@@ -483,7 +475,7 @@ def create_scatter_analysis(data):
 * Happy populations show greater crisis adaptability
 * Mental health infrastructure proves crucial during emergencies
 
-### 📊 Statistical Significance Summary
+### Statistical Significance Summary
 
 | Hypothesis | Test Result | Effect Size | Confidence |
 |------------|-------------|-------------|------------|
@@ -492,7 +484,7 @@ def create_scatter_analysis(data):
 | **Happiness correlates with pandemic resilience** | ✅ Confirmed | Medium (0.34) | 99.9% |
 | **Geographic clustering exists** | ✅ Confirmed | - | 95% |
 
-### 🌍 Regional Pattern Insights
+### Regional Pattern Insights
 
 #### Nordic Excellence Model
 * **Characteristics**: High happiness, low CFR, strong social support
@@ -508,9 +500,9 @@ def create_scatter_analysis(data):
 
 ---
 
-## 🚀 Future Work
+## Future Work
 
-### 🔬 Research Extensions
+### Research Extensions
 
 #### Advanced Analytics
  [ ] **Machine Learning Prediction**: Develop pandemic outcome prediction models
@@ -530,7 +522,7 @@ def create_scatter_analysis(data):
  [ ] **3D Visualizations**: Multi-dimensional relationship exploration
  [ ] **Mobile Optimization**: Responsive design for all devices
 
-### 🏥 Policy Applications
+### Policy Applications
 
 #### Public Health Planning
  **Happiness-Based Risk Assessment**: Use happiness metrics for pandemic preparedness
@@ -544,9 +536,9 @@ def create_scatter_analysis(data):
 
 ---
 
-## 📈 Technical Achievements
+## Technical Achievements
 
-### 🏆 Data Science Skills Demonstrated
+### Data Science Skills Demonstrated
 
 | Skill Category | Specific Techniques | Proficiency Level |
 |----------------|-------------------|-------------------|
@@ -557,7 +549,7 @@ def create_scatter_analysis(data):
 | **Domain Knowledge** | Public health, economics | ⭐⭐⭐⭐ |
 | **Communication** | Documentation, insights presentation | ⭐⭐⭐⭐⭐ |
 
-### 💻 Technical Implementation Highlights
+### Technical Implementation Highlights
 
 * **Robust Data Pipeline**: Comprehensive preprocessing and validation
 * **Statistical Rigor**: Multiple correlation methods with significance testing
@@ -567,16 +559,14 @@ def create_scatter_analysis(data):
 
 ---
 
-## 👨‍💻 Author
+## Author
 
+ **Expertise**: Data Science, Statistical Analysis, Public Health Research  
+ **LinkedIn**: [Your LinkedIn Profile]  
+ **GitHub**: [@eaamankwah](https://github.com/eaamankwah)  
+ **Portfolio**: [Data Science Portfolio]
 
-
-🎓 **Expertise**: Data Science, Statistical Analysis, Public Health Research  
-🔗 **LinkedIn**: [Your LinkedIn Profile]  
-🐙 **GitHub**: [@eaamankwah](https://github.com/eaamankwah)  
-📊 **Portfolio**: [Data Science Portfolio]
-
-### 🏅 Professional Qualifications
+###  Professional Qualifications
 * **Data Science Specialization**: Advanced statistical analysis and machine learning
 * **Public Health Research**: Epidemiological analysis and health informatics
 * **Python Programming**: Expert-level data manipulation and visualization
@@ -584,17 +574,17 @@ def create_scatter_analysis(data):
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions to enhance this analysis! Here's how you can help:
 
-### 🔧 Contribution Areas
+###  Contribution Areas
 * **Data Sources**: Add new datasets or variables
 * **Analysis Methods**: Implement advanced statistical techniques  
 * **Visualizations**: Create new chart types or interactive elements
 * **Documentation**: Improve explanations and add tutorials
 
-### 📝 Contribution Process
+### Contribution Process
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
@@ -603,18 +593,18 @@ We welcome contributions to enhance this analysis! Here's how you can help:
 
 ---
 
-## 📝 License & Ethics
+## License & Ethics
 
 ### 📋 Usage Terms
 This project is available under the MIT License for educational and research purposes. Please cite this work if you use it in your research or publications.
 
-### 🔒 Data Ethics & Privacy
+### Data Ethics & Privacy
 * **Public Data Sources**: All datasets used are publicly available and anonymized
 * **Responsible Analysis**: Findings presented with appropriate statistical caveats
 * **No Personal Data**: No individually identifiable information processed
 * **Bias Awareness**: Acknowledged potential biases and limitations in data
 
-### 📚 Citation
+### Citation
 ```
 Exploring Relationships Between Pandemic Impact and Global Happiness Indices. 
 GitHub Repository: https://github.com/eaamankwah/Covid19-Data-Analysis-and-Visualization
@@ -624,17 +614,17 @@ GitHub Repository: https://github.com/eaamankwah/Covid19-Data-Analysis-and-Visua
 
 <div align="center">
 
-### 🌟 Star this repository if you found it valuable for your research!
+### Star this repository if you found it valuable for your research!
 
 [![GitHub stars](https://img.shields.io/github/stars/eaamankwah/Covid19-Data-Analysis-and-Visualization?style=social)](https://github.com/eaamankwah/Covid19-Data-Analysis-and-Visualization/stargazers)
 
-**Built with 📊 for Public Health Research & Data Science Excellence**
+**Built with for Public Health Research & Data Science Excellence**
 
 ---
 
 *"Data tells stories. Our job is to listen, analyze, and share insights that matter."*
 
-### 🌍 Impact Statement
+### Impact Statement
 
 This analysis contributes to understanding how societal well-being factors influence pandemic resilience, providing evidence-based insights for public health policy and crisis preparedness planning.
 
